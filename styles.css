@@ -258,11 +258,17 @@ a {
 
 .hero-title {
   margin: 0 0 18px;
-  font-size: clamp(2.1rem, 4.6vw, 3.25rem);
-  line-height: 1.15;
-  letter-spacing: -0.03em;
+  font-size: clamp(1.75rem, 3.5vw, 2.6rem);
+  line-height: 1.2;
+  letter-spacing: -0.028em;
   font-weight: 800;
-  max-width: 880px;
+  max-width: 100%;
+}
+
+@media (max-width: 860px) {
+  .desktop-break {
+    display: none;
+  }
 }
 
 .gradient-text {
